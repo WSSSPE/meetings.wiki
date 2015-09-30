@@ -1,15 +1,14 @@
 Welcome to the WSSSPE wiki!
  (edited by Dan :) )
 
-* Metrics 
 * Best practices
-* Engineering design
 * Funding specialist expertise
-* Publishing software
-* Software credit
-* Training
-* Industry interaction
-* User communities
-* Legacy software
 * Catalogs
-
+* Industry interaction
+* Legacy software
+* Engineering design principles
+* Metrics 
+* Training
+* Software credit
+* Publishing software
+* User communities
